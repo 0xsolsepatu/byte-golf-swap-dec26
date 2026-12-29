@@ -1,4 +1,3 @@
-import fs from "fs";
-const [file] = fs.readdirSync("/input");
-const input = fs.readFileSync("/input/" + file, "utf8");
-fs.writeFileSync("/output/" + file.slice(0, -3) + ".out", input.replace(/([^\n])([^\n])/gu, "$2$1"));
+import{readdirSync as a,readFileSync as b,writeFileSync as c}from"fs";
+const[f]=a("/input");
+c("/output/"+f.slice(0,-3)+".out",b("/input/"+f,"utf8").replace(/([^\n])([^\n])/gu,"$2$1"));
